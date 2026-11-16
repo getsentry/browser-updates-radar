@@ -727,7 +727,7 @@
   },
   "chromestatus:5152215540039680": {
     "issue": null,
-    "fingerprint": "qrt7mb",
+    "fingerprint": "dle5wu",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -775,7 +775,7 @@
   },
   "chromestatus:5075532483657728": {
     "issue": null,
-    "fingerprint": "hze9wp",
+    "fingerprint": "1v50f44",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -885,7 +885,7 @@
   },
   "chromestatus:5107682460696576": {
     "issue": null,
-    "fingerprint": "xs7j4x",
+    "fingerprint": "754pyl",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -1033,7 +1033,7 @@
   },
   "chromestatus:5174965228929024": {
     "issue": null,
-    "fingerprint": "1cq3hhi",
+    "fingerprint": "skpv0p",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -1056,9 +1056,9 @@
     "chrome": "Proposed"
   },
   "chromestatus:5092584283308032": {
-    "issue": null,
-    "fingerprint": "1omt5p8",
-    "impact": null,
+    "issue": 57,
+    "fingerprint": "1tqw2dx",
+    "impact": "watch",
     "chrome": "Proposed"
   },
   "chromestatus:5089961022980096": {
@@ -1122,7 +1122,7 @@
   },
   "chromestatus:4787972240179200": {
     "issue": null,
-    "fingerprint": "1aq1v6r",
+    "fingerprint": "5l7e0u",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -1161,7 +1161,7 @@
   },
   "chromestatus:5079784523694080": {
     "issue": null,
-    "fingerprint": "dfamou",
+    "fingerprint": "b1cdy1",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -1221,5 +1221,52 @@
     "issue": 51,
     "fingerprint": "1te715d",
     "impact": "watch"
+  },
+  "chromestatus:5136319775899648": {
+    "issue": null,
+    "fingerprint": "ta4yux",
+    "impact": null,
+    "chrome": "Proposed"
+  },
+  "chromestatus:5124748525830144": {
+    "issue": 56,
+    "fingerprint": "19hb6aj",
+    "impact": "watch",
+    "chrome": "Proposed"
+  },
+  "chromestatus:5068149209825280": {
+    "issue": null,
+    "fingerprint": "grx58b",
+    "impact": null,
+    "chrome": "Proposed"
+  },
+  "chromestatus:5077164932333568": {
+    "issue": null,
+    "fingerprint": "1dwcea2",
+    "impact": null,
+    "chrome": "Proposed"
+  },
+  "chromestatus:5177732519559168": {
+    "issue": null,
+    "fingerprint": "1ovhd0k",
+    "impact": null,
+    "chrome": "Proposed"
+  },
+  "chromestatus:5191118118584320": {
+    "issue": null,
+    "fingerprint": "1ct5a5u",
+    "impact": null,
+    "chrome": "Proposed"
+  },
+  "chromestatus:5754395122860032": {
+    "issue": 55,
+    "fingerprint": "h7fika",
+    "impact": "breaking",
+    "chrome": "In developer trial (Behind a flag)"
+  },
+  "webkit:https://webkit.org/blog/18608/safari-on-apple-homeview/": {
+    "issue": null,
+    "fingerprint": "qousx9",
+    "impact": null
   }
 }
