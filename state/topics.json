@@ -297,8 +297,9 @@
   },
   "chromestatus:6492906882990080": {
     "issue": null,
-    "fingerprint": "120u0gd",
-    "impact": null
+    "fingerprint": "1e4h67d",
+    "impact": null,
+    "chrome": "Proposed"
   },
   "chromestatus:5189864286978048": {
     "issue": 17,
@@ -491,7 +492,7 @@
   },
   "chromestatus:5811907077472256": {
     "issue": null,
-    "fingerprint": "1mmw2kd",
+    "fingerprint": "1b4jb0l",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -727,7 +728,7 @@
   },
   "chromestatus:5152215540039680": {
     "issue": null,
-    "fingerprint": "dle5wu",
+    "fingerprint": "l4pd63",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -775,7 +776,7 @@
   },
   "chromestatus:5075532483657728": {
     "issue": null,
-    "fingerprint": "1v50f44",
+    "fingerprint": "ccafgh",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -846,7 +847,7 @@
   },
   "chromestatus:5112398709129216": {
     "issue": 34,
-    "fingerprint": "ionnf2",
+    "fingerprint": "yyki99",
     "impact": "watch",
     "chrome": "Proposed"
   },
@@ -885,7 +886,7 @@
   },
   "chromestatus:5107682460696576": {
     "issue": null,
-    "fingerprint": "754pyl",
+    "fingerprint": "lbdwp6",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -949,13 +950,13 @@
   },
   "chromestatus:5148774971342848": {
     "issue": null,
-    "fingerprint": "lry03u",
+    "fingerprint": "1qyfqy1",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5183354944225280": {
     "issue": null,
-    "fingerprint": "1guef4w",
+    "fingerprint": "eic7nj",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -967,7 +968,7 @@
   },
   "chromestatus:5109912169480192": {
     "issue": null,
-    "fingerprint": "16bz1mb",
+    "fingerprint": "32d6j6",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -985,7 +986,7 @@
   },
   "chromestatus:5086608215900160": {
     "issue": null,
-    "fingerprint": "1fm7c2b",
+    "fingerprint": "r55c1e",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -1015,13 +1016,13 @@
   },
   "chromestatus:6207138742534144": {
     "issue": null,
-    "fingerprint": "e0268y",
+    "fingerprint": "1d502m9",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5169798320357376": {
     "issue": null,
-    "fingerprint": "18wlovv",
+    "fingerprint": "yw0tju",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -1057,7 +1058,7 @@
   },
   "chromestatus:5092584283308032": {
     "issue": 57,
-    "fingerprint": "1tqw2dx",
+    "fingerprint": "11fetf6",
     "impact": "watch",
     "chrome": "Proposed"
   },
@@ -1069,13 +1070,13 @@
   },
   "chromestatus:5180947573112832": {
     "issue": null,
-    "fingerprint": "envvpq",
+    "fingerprint": "1njive5",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:4860330806214656": {
     "issue": null,
-    "fingerprint": "1py3f8f",
+    "fingerprint": "1hz0jsu",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -1098,13 +1099,13 @@
   },
   "chromestatus:5144333908049920": {
     "issue": null,
-    "fingerprint": "18w670p",
+    "fingerprint": "lv9drc",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5188639100370944": {
     "issue": null,
-    "fingerprint": "myh9av",
+    "fingerprint": "1rv06",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -1116,25 +1117,25 @@
   },
   "chromestatus:5123480866783232": {
     "issue": null,
-    "fingerprint": "tu97i7",
+    "fingerprint": "111frfi",
     "impact": null,
     "chrome": "Enabled by default"
   },
   "chromestatus:4787972240179200": {
     "issue": null,
-    "fingerprint": "5l7e0u",
+    "fingerprint": "152y0qj",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5120203192139776": {
     "issue": null,
-    "fingerprint": "w52m8i",
+    "fingerprint": "qhyrsa",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5235261159112704": {
     "issue": null,
-    "fingerprint": "o28yjb",
+    "fingerprint": "1ukxbue",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -1161,13 +1162,13 @@
   },
   "chromestatus:5079784523694080": {
     "issue": null,
-    "fingerprint": "b1cdy1",
+    "fingerprint": "7s6s8m",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5158277221580800": {
     "issue": 49,
-    "fingerprint": "scvhlb",
+    "fingerprint": "1jz04z2",
     "impact": "opportunity",
     "chrome": "Proposed"
   },
@@ -1178,37 +1179,37 @@
   },
   "chromestatus:5187917373898752": {
     "issue": null,
-    "fingerprint": "dg9jui",
+    "fingerprint": "7t5pea",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5085237991309312": {
     "issue": 53,
-    "fingerprint": "1wsyssq",
+    "fingerprint": "1vasz0n",
     "impact": "watch",
     "chrome": "Proposed"
   },
   "chromestatus:6325545693478912": {
     "issue": null,
-    "fingerprint": "vav9hp",
+    "fingerprint": "118h7hm",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5142074717503488": {
     "issue": null,
-    "fingerprint": "1eyc0ml",
+    "fingerprint": "1agtl6y",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5177569273053184": {
     "issue": null,
-    "fingerprint": "i13n4y",
+    "fingerprint": "pgu1nj",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5160724576993280": {
     "issue": null,
-    "fingerprint": "1wf4vlr",
+    "fingerprint": "5b9qki",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -1224,37 +1225,37 @@
   },
   "chromestatus:5136319775899648": {
     "issue": null,
-    "fingerprint": "ta4yux",
+    "fingerprint": "zkouib",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5124748525830144": {
     "issue": 56,
-    "fingerprint": "19hb6aj",
+    "fingerprint": "m0vwfu",
     "impact": "watch",
     "chrome": "Proposed"
   },
   "chromestatus:5068149209825280": {
     "issue": null,
-    "fingerprint": "grx58b",
+    "fingerprint": "fl1xcq",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5077164932333568": {
     "issue": null,
-    "fingerprint": "1dwcea2",
+    "fingerprint": "18l2utb",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5177732519559168": {
     "issue": null,
-    "fingerprint": "1ovhd0k",
+    "fingerprint": "ip5o4h",
     "impact": null,
     "chrome": "Proposed"
   },
   "chromestatus:5191118118584320": {
     "issue": null,
-    "fingerprint": "1ct5a5u",
+    "fingerprint": "1aqrdtb",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -1267,6 +1268,39 @@
   "webkit:https://webkit.org/blog/18608/safari-on-apple-homeview/": {
     "issue": null,
     "fingerprint": "qousx9",
+    "impact": null
+  },
+  "chromestatus:5071155760332800": {
+    "issue": null,
+    "fingerprint": "igs7ik",
+    "impact": null,
+    "chrome": "Proposed"
+  },
+  "chromestatus:5206462350622720": {
+    "issue": 60,
+    "fingerprint": "8n7pc5",
+    "impact": "watch",
+    "chrome": "Proposed"
+  },
+  "chromestatus:5106126157905920": {
+    "issue": null,
+    "fingerprint": "1xy1wy3",
+    "impact": null,
+    "chrome": "Proposed"
+  },
+  "webkit:https://webkit.org/blog/18646/global-privacy-control-gpc-webkit-api/": {
+    "issue": 59,
+    "fingerprint": "3u43w0",
+    "impact": "watch"
+  },
+  "webkit:https://webkit.org/blog/18652/release-notes-for-safari-technology-preview-257/": {
+    "issue": 58,
+    "fingerprint": "i5kbpv",
+    "impact": "opportunity"
+  },
+  "webkit:https://webkit.org/blog/18621/introducing-spatial-css-a-developer-preview/": {
+    "issue": null,
+    "fingerprint": "16ts80p",
     "impact": null
   }
 }
