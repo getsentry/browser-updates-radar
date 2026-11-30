@@ -776,7 +776,7 @@
   },
   "chromestatus:5075532483657728": {
     "issue": null,
-    "fingerprint": "ccafgh",
+    "fingerprint": "aj1wq9",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -950,7 +950,7 @@
   },
   "chromestatus:5148774971342848": {
     "issue": null,
-    "fingerprint": "1qyfqy1",
+    "fingerprint": "1svu8a1",
     "impact": null,
     "chrome": "Proposed"
   },
@@ -1278,7 +1278,7 @@
   },
   "chromestatus:5206462350622720": {
     "issue": 60,
-    "fingerprint": "8n7pc5",
+    "fingerprint": "166dn3d",
     "impact": "watch",
     "chrome": "Proposed"
   },
@@ -1302,5 +1302,17 @@
     "issue": null,
     "fingerprint": "16ts80p",
     "impact": null
+  },
+  "chromestatus:5009529854099456": {
+    "issue": null,
+    "fingerprint": "181gpl5",
+    "impact": null,
+    "chrome": "Proposed"
+  },
+  "chromestatus:5168050646155264": {
+    "issue": null,
+    "fingerprint": "1phryuy",
+    "impact": null,
+    "chrome": "In development"
   }
 }
