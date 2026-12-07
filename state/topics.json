@@ -1314,5 +1314,23 @@
     "fingerprint": "1phryuy",
     "impact": null,
     "chrome": "In development"
+  },
+  "chromestatus:5149597570826240": {
+    "issue": null,
+    "fingerprint": "17wwx7a",
+    "impact": null,
+    "chrome": "Proposed"
+  },
+  "chromestatus:4885575595458560": {
+    "issue": null,
+    "fingerprint": "1ropv70",
+    "impact": null,
+    "chrome": "In developer trial (Behind a flag)"
+  },
+  "chromestatus:5097864555528192": {
+    "issue": null,
+    "fingerprint": "1mucrse",
+    "impact": null,
+    "chrome": "Proposed"
   }
 }
